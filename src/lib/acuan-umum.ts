@@ -109,7 +109,7 @@ export const acuanUmumBySlug: Record<string, ReferenceSpecTable[]> = {
         r("Debu", "Dust", "Maks. 1", "Max. 1", "%"),
         r("Biji", "Seeds", "100% dibuang untuk seedless", "100% removed for seedless"),
         r("Parameter standar resmi", "Official standard parameters", "Standar pulp asam (IS 6364 India, MS 1236 Malaysia) memakai: kadar biji, benda asing, abu tak larut asam, total asam tartarat, gula pereduksi", "Tamarind pulp standards (IS 6364 India, MS 1236 Malaysia) use: seed content, foreign matter, acid-insoluble ash, total tartaric acid, reducing sugars"),
-        r("Kemasan", "Packing", "Karton 25 kg. Blok 5 / 10 / 20 kg. Slab ritel 500 g atau 1 kg, 20 x 1 kg per master carton (20 kg)", "25 kg cartons. 5 / 10 / 20 kg blocks. Retail slabs 500 g or 1 kg, 20 x 1 kg per master carton (20 kg)"),
+        r("Kemasan", "Packing", "Karton 50 kg", "50 kg cartons"),
         r("Umur simpan", "Shelf life", "12–24 bulan di tempat sejuk dan kering", "12–24 months in a cool, dry place", "bulan"),
         r("Dokumen", "Documents", "Phytosanitary, COO, fumigasi, COA bila ada", "Phytosanitary, COO, fumigation, COA if available"),
       ],

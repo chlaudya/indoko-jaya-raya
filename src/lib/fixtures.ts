@@ -173,9 +173,6 @@ export const ui = {
   openPositions: { id: "Posisi terbuka", en: "Open positions" },
   noOpenPositions: { id: "Tidak ada posisi terbuka saat ini.", en: "No open positions right now." },
   careersEmptyHint: { id: "Hubungi kami via WhatsApp untuk informasi karier.", en: "Contact us on WhatsApp for career information." },
-  // Image credit captions (e.g. Wikimedia photos in the product gallery).
-  photoCredit: { id: "Foto", en: "Photo" },
-  photoCropped: { id: "dipotong", en: "cropped" },
   roleDescription: { id: "Deskripsi posisi", en: "The role" },
   qualifications: { id: "Kualifikasi", en: "Qualifications" },
   location: { id: "Lokasi", en: "Location" },
@@ -374,7 +371,10 @@ export const products: Product[] = [
     name: { id: "Asam Jawa", en: "Tamarind" },
     shortBlurb: { id: "Asam jawa siap olah.", en: "Tamarind ready for processing." },
     description: { id: "Asam jawa untuk pasar domestik dan ekspor.", en: "Tamarind for domestic and export markets." },
-    specs: [{ label: { id: "Bentuk", en: "Form" }, value: { id: "Kupas", en: "Peeled" } }],
+    specs: [
+      { label: { id: "Bentuk", en: "Form" }, value: { id: "Kupas", en: "Peeled" } },
+      { label: { id: "Kemasan", en: "Packaging" }, value: { id: "50 kg", en: "50 kg" } },
+    ],
   },
   {
     slug: "kacang-tanah",
@@ -400,7 +400,7 @@ export const products: Product[] = [
   },
   {
     slug: "ubi-porang",
-    image: "cardPorangPlant",
+    image: "cardPorangChips",
     kind: "product",
     category: "umbi",
     featured: true,

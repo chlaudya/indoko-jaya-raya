@@ -582,16 +582,12 @@
     "status": "stock-placeholder: replace with client photo"
   },
   {
-    "name": "card-porang-corm.webp",
-    "source": "https://commons.wikimedia.org/wiki/File:Amorphophallus_konjac_knolle.jpg",
+    "name": "card-porang-dried-chips.png",
+    "source": "user-provided image",
     "kind": "card",
-    "width": 1200,
-    "height": 900,
-    "quality": 68,
-    "kb": 105,
-    "license": "CC BY-SA 3.0",
-    "author": "Sebastian Stabinger",
-    "status": "stock-placeholder: replace with client corm photo"
+    "width": 1292,
+    "height": 1288,
+    "status": "approved by user"
   },
   {
     "name": "card-porang-stem.webp",
